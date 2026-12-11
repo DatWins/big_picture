@@ -8,4 +8,4 @@ header_menu: true
 
 ***My blog***
 
-- {{<extlink text="Scotch Gambit" href="https://datwins.github.io/guess_scotch_gambit/" icon="fa fa-external-link">}}
+- {{<extlink text="Youtube Blog - Learning from Youtube Videos" href="https://github.com/DatWins/owl_wisdom" icon="fa fa-external-link">}}
