@@ -1,6 +1,5 @@
 
-#baseURL = "https://datwins.github.io/ourlove/"
-#baseURL = "https://example.com"
+#baseURL = "https://datwins.github.io/big_picture/"
 baseURL = "/"
 
 # This is a "one page"-website, so we do not need these kinds of pages...
