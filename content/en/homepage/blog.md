@@ -7,3 +7,5 @@ header_menu: true
 ---
 
 ***My blog***
+
+- {{<extlink text="Scotch Gambit" href="https://datwins.github.io/guess_scotch_gambit/" icon="fa fa-external-link">}}
